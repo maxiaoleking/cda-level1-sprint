@@ -1,0 +1,17 @@
+<svg viewBox="0 0 320 600" xmlns="http://www.w3.org/2000/svg" role="img"><text x="16" y="20" fill="currentColor" font-size="13" font-weight="bold" font-family="sans-serif">总体分布：严重右偏</text>
+<line x1="20" y1="125" x2="300" y2="125" stroke="currentColor" stroke-width="1" opacity=".4"/>
+<path d="M 25 125 C 60 122 78 40 105 34 C 140 28 175 78 225 105 C 260 122 285 124 300 125" fill="rgba(226,87,76,.18)" stroke="#e2574c" stroke-width="2"/>
+<text x="16" y="145" fill="currentColor" font-size="11" font-family="sans-serif">峰在左，长尾向右</text>
+<text x="16" y="170" fill="currentColor" font-size="13" font-weight="bold" font-family="sans-serif">n=5：样本均值分布</text>
+<line x1="20" y1="275" x2="300" y2="275" stroke="currentColor" stroke-width="1" opacity=".4"/>
+<path d="M 20 275 C 55 272 75 215 105 202 C 135 190 165 210 200 240 C 235 262 270 272 300 275" fill="rgba(91,108,255,.2)" stroke="#5b6cff" stroke-width="2"/>
+<text x="16" y="295" fill="currentColor" font-size="11" font-family="sans-serif">已向正态靠拢，但仍右偏</text>
+<text x="16" y="320" fill="currentColor" font-size="13" font-weight="bold" font-family="sans-serif">n=10：样本均值分布</text>
+<line x1="20" y1="425" x2="300" y2="425" stroke="currentColor" stroke-width="1" opacity=".4"/>
+<path d="M 20 425 C 70 422 100 380 130 358 C 155 342 185 345 210 370 C 240 398 275 418 300 425" fill="rgba(91,108,255,.2)" stroke="#5b6cff" stroke-width="2"/>
+<text x="16" y="445" fill="currentColor" font-size="11" font-family="sans-serif">更接近正态，仍略右偏</text>
+<text x="16" y="470" fill="currentColor" font-size="13" font-weight="bold" font-family="sans-serif">n=30：样本均值分布</text>
+<line x1="20" y1="575" x2="300" y2="575" stroke="currentColor" stroke-width="1" opacity=".4"/>
+<path d="M 20 575 C 90 575 120 568 145 495 C 152 474 168 474 175 495 C 200 568 230 575 300 575" fill="rgba(91,108,255,.2)" stroke="#5b6cff" stroke-width="2"/>
+<text x="16" y="595" fill="currentColor" font-size="11" font-family="sans-serif">近似正态</text>
+</svg>

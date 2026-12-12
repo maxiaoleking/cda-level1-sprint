@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+  <title>CDA Level 1 冲刺提分系统 v2.0</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎯</text></svg>">
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" onclick="App.go('home')">
+        <span class="brand-badge">CDA L1</span>
+        <div>
+          <div class="brand-title">冲刺提分系统 <span class="ver">v2.0</span></div>
+          <div class="brand-sub">官方 8 PART 考纲 · FSRS 遗忘曲线 · Obsidian 笔记融合</div>
+        </div>
+      </div>
+      <nav class="topnav" id="topnav">
+        <button class="nav-btn active" data-tab="home" onclick="App.go('home')">🎯 冲刺驾驶舱</button>
+        <button class="nav-btn" data-tab="quiz" onclick="App.go('quiz')">⚡ FSRS 刷题</button>
+        <button class="nav-btn" data-tab="mock" onclick="App.go('mock')">📝 全真模考</button>
+        <button class="nav-btn" data-tab="wrong" onclick="App.go('wrong')">🔥 错题攻坚 <span class="nav-pill" id="nav-wrong-count">0</span></button>
+        <button class="nav-btn" data-tab="cheat" onclick="App.go('cheat')">📖 考前速查</button>
+      </nav>
+      <div class="sync-pill" id="sync-status" title="云端进度同步状态">● 加载中</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="loading-screen" class="card center-box">
+      <div class="spinner"></div>
+      <div style="margin-top:12px;color:var(--mut)">正在加载 1,294 道考纲题库、FSRS 复习队列与 Obsidian 速查库…</div>
+    </div>
+
+    <section id="view-home" class="view hidden"></section>
+    <section id="view-quiz" class="view hidden"></section>
+    <section id="view-mock" class="view hidden"></section>
+    <section id="view-wrong" class="view hidden"></section>
+    <section id="view-cheat" class="view hidden"></section>
+  </main>
+
+  <nav class="mobnav" id="mobnav">
+    <button class="mob-btn active" data-tab="home" onclick="App.go('home')"><span>🎯</span><span>驾驶舱</span></button>
+    <button class="mob-btn" data-tab="quiz" onclick="App.go('quiz')"><span>⚡</span><span>刷题</span></button>
+    <button class="mob-btn" data-tab="mock" onclick="App.go('mock')"><span>📝</span><span>模考</span></button>
+    <button class="mob-btn" data-tab="wrong" onclick="App.go('wrong')"><span>🔥</span><span>错题</span></button>
+    <button class="mob-btn" data-tab="cheat" onclick="App.go('cheat')"><span>📖</span><span>速查</span></button>
+  </nav>
+
+  <!-- Toast & Modal -->
+  <div id="toast" class="toast hidden"></div>
+  <div id="modal-root" class="modal-backdrop hidden" onclick="if(event.target===this)App.closeModal()">
+    <div class="modal-card" id="modal-body"></div>
+  </div>
+
+  <script src="assets/fsrs.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

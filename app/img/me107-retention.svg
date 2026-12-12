@@ -1,0 +1,121 @@
+<svg viewBox="0 0 640 308" xmlns="http://www.w3.org/2000/svg" role="img"><text x="16" y="20" fill="currentColor" font-size="13" font-weight="bold" font-family="sans-serif">不同注册日期用户留存率（第0–7日）</text>
+<rect x="16" y="30" width="608" height="24" fill="rgba(91,108,255,.14)"/>
+<rect x="16" y="30" width="608" height="264" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<line x1="104" y1="30" x2="104" y2="294" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="169" y1="30" x2="169" y2="294" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="234" y1="30" x2="234" y2="294" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="299" y1="30" x2="299" y2="294" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="364" y1="30" x2="364" y2="294" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="429" y1="30" x2="429" y2="294" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="494" y1="30" x2="494" y2="294" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="559" y1="30" x2="559" y2="294" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="16" y1="54" x2="624" y2="54" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="78" x2="624" y2="78" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="102" x2="624" y2="102" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="126" x2="624" y2="126" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="150" x2="624" y2="150" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="174" x2="624" y2="174" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="198" x2="624" y2="198" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="222" x2="624" y2="222" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="246" x2="624" y2="246" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="270" x2="624" y2="270" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<text x="60.0" y="46" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">注册日期</text>
+<text x="136.5" y="46" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">第0日</text>
+<text x="201.5" y="46" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">第1日</text>
+<text x="266.5" y="46" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">第2日</text>
+<text x="331.5" y="46" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">第3日</text>
+<text x="396.5" y="46" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">第4日</text>
+<text x="461.5" y="46" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">第5日</text>
+<text x="526.5" y="46" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">第6日</text>
+<text x="591.5" y="46" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">第7日</text>
+<text x="60.0" y="70" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">2020/7/1</text>
+<text x="136.5" y="70" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">100%</text>
+<text x="201.5" y="70" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">47.33%</text>
+<text x="266.5" y="70" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">47.33%</text>
+<text x="331.5" y="70" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">61.07%</text>
+<text x="396.5" y="70" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">61.07%</text>
+<text x="461.5" y="70" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">61.83%</text>
+<text x="526.5" y="70" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">67.18%</text>
+<text x="591.5" y="70" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">65.65%</text>
+<text x="60.0" y="94" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">2020/7/2</text>
+<text x="136.5" y="94" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">100%</text>
+<text x="201.5" y="94" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">50.51%</text>
+<text x="266.5" y="94" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">55.56%</text>
+<text x="331.5" y="94" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">62.63%</text>
+<text x="396.5" y="94" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">64.65%</text>
+<text x="461.5" y="94" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">63.64%</text>
+<text x="526.5" y="94" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">69.70%</text>
+<text x="591.5" y="94" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">66.67%</text>
+<text x="60.0" y="118" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">2020/7/3</text>
+<text x="136.5" y="118" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">100%</text>
+<text x="201.5" y="118" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">56.48%</text>
+<text x="266.5" y="118" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">61.11%</text>
+<text x="331.5" y="118" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">75.00%</text>
+<text x="396.5" y="118" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">70.37%</text>
+<text x="461.5" y="118" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">65.74%</text>
+<text x="526.5" y="118" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">57.41%</text>
+<text x="591.5" y="118" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">63.89%</text>
+<text x="60.0" y="142" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">2020/7/4</text>
+<text x="136.5" y="142" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">100%</text>
+<text x="201.5" y="142" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">52.63%</text>
+<text x="266.5" y="142" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">59.65%</text>
+<text x="331.5" y="142" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">72.81%</text>
+<text x="396.5" y="142" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">70.18%</text>
+<text x="461.5" y="142" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">68.42%</text>
+<text x="526.5" y="142" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">61.40%</text>
+<text x="591.5" y="142" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">27.19%</text>
+<text x="60.0" y="166" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">2020/7/5</text>
+<text x="136.5" y="166" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">100%</text>
+<text x="201.5" y="166" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">63.87%</text>
+<text x="266.5" y="166" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">64.71%</text>
+<text x="331.5" y="166" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">73.11%</text>
+<text x="396.5" y="166" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">68.91%</text>
+<text x="461.5" y="166" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">68.07%</text>
+<text x="526.5" y="166" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">37.82%</text>
+<text x="591.5" y="166" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">30.25%</text>
+<text x="60.0" y="190" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">2020/7/6</text>
+<text x="136.5" y="190" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">100%</text>
+<text x="201.5" y="190" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">74.49%</text>
+<text x="266.5" y="190" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">67.35%</text>
+<text x="331.5" y="190" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">75.51%</text>
+<text x="396.5" y="190" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">68.37%</text>
+<text x="461.5" y="190" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">34.69%</text>
+<text x="526.5" y="190" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">31.63%</text>
+<text x="591.5" y="190" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">31.63%</text>
+<text x="60.0" y="214" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">2020/7/7</text>
+<text x="136.5" y="214" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">100%</text>
+<text x="201.5" y="214" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">71.30%</text>
+<text x="266.5" y="214" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">77.78%</text>
+<text x="331.5" y="214" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">77.78%</text>
+<text x="396.5" y="214" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">35.19%</text>
+<text x="461.5" y="214" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">42.59%</text>
+<text x="526.5" y="214" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">36.11%</text>
+<text x="591.5" y="214" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">43.52%</text>
+<text x="60.0" y="238" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">2020/7/8</text>
+<text x="136.5" y="238" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">100%</text>
+<text x="201.5" y="238" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">74.07%</text>
+<text x="266.5" y="238" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">73.15%</text>
+<text x="331.5" y="238" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">49.07%</text>
+<text x="396.5" y="238" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">47.22%</text>
+<text x="461.5" y="238" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">46.30%</text>
+<text x="526.5" y="238" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">47.22%</text>
+<text x="591.5" y="238" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">51.85%</text>
+<text x="60.0" y="262" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">2020/7/9</text>
+<text x="136.5" y="262" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">100%</text>
+<text x="201.5" y="262" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">67.24%</text>
+<text x="266.5" y="262" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">57.76%</text>
+<text x="331.5" y="262" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">43.97%</text>
+<text x="396.5" y="262" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">57.76%</text>
+<text x="461.5" y="262" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">48.28%</text>
+<text x="526.5" y="262" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">46.55%</text>
+<text x="591.5" y="262" text-anchor="middle" fill="currentColor" font-size="11" font-family="sans-serif">57.76%</text>
+<text x="60.0" y="286" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">总计</text>
+<text x="136.5" y="286" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">100.00%</text>
+<text x="201.5" y="286" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">61.64%</text>
+<text x="266.5" y="286" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">62.34%</text>
+<text x="331.5" y="286" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">65.43%</text>
+<text x="396.5" y="286" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">60.44%</text>
+<text x="461.5" y="286" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">55.94%</text>
+<text x="526.5" y="286" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">50.85%</text>
+<text x="591.5" y="286" text-anchor="middle" fill="currentColor" font-size="11" font-weight="bold" font-family="sans-serif">48.85%</text>
+</svg>

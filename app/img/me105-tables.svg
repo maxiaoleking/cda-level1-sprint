@@ -1,0 +1,36 @@
+<svg viewBox="0 0 320 553" xmlns="http://www.w3.org/2000/svg" role="img"><text x="16" y="20" fill="currentColor" font-size="13" font-weight="bold" font-family="sans-serif">零售表、VIP表与日期表结构</text>
+<rect x="16" y="30" width="288" height="22" fill="rgba(91,108,255,.14)"/>
+<rect x="16" y="30" width="288" height="192" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<text x="28" y="45" fill="currentColor" font-size="12" font-weight="bold" font-family="sans-serif">零售表 retail</text>
+<text x="28" y="65" fill="currentColor" font-size="11" font-family="sans-serif">ID零售单ID</text>
+<text x="28" y="82" fill="currentColor" font-size="11" font-family="sans-serif">MASTERID零售单编号</text>
+<text x="28" y="99" fill="currentColor" font-size="11" font-family="sans-serif">DATEID日期ID</text>
+<text x="28" y="116" fill="currentColor" font-size="11" font-family="sans-serif">BILLDATE日期</text>
+<text x="28" y="133" fill="currentColor" font-size="11" font-family="sans-serif">STOREID店铺ID</text>
+<text x="28" y="150" fill="currentColor" font-size="11" font-family="sans-serif">VIPID会员ID</text>
+<text x="28" y="167" fill="currentColor" font-size="11" font-family="sans-serif">EMPID员工ID</text>
+<text x="28" y="184" fill="currentColor" font-size="11" font-family="sans-serif">QTY数量</text>
+<text x="28" y="201" fill="currentColor" font-size="11" font-family="sans-serif">RAMOUNT零售金额</text>
+<text x="28" y="218" fill="currentColor" font-size="11" font-family="sans-serif">FAMOUNT成交金额</text>
+<rect x="16" y="232" width="288" height="22" fill="rgba(91,108,255,.14)"/>
+<rect x="16" y="232" width="288" height="243" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<text x="28" y="247" fill="currentColor" font-size="12" font-weight="bold" font-family="sans-serif">VIP表 vip</text>
+<text x="28" y="267" fill="currentColor" font-size="11" font-family="sans-serif">ID会员ID</text>
+<text x="28" y="284" fill="currentColor" font-size="11" font-family="sans-serif">VIPNAME姓名</text>
+<text x="28" y="301" fill="currentColor" font-size="11" font-family="sans-serif">SEX性别</text>
+<text x="28" y="318" fill="currentColor" font-size="11" font-family="sans-serif">BIRTHDAY生日</text>
+<text x="28" y="335" fill="currentColor" font-size="11" font-family="sans-serif">PHONE手机</text>
+<text x="28" y="352" fill="currentColor" font-size="11" font-family="sans-serif">ADDRESS地址</text>
+<text x="28" y="369" fill="currentColor" font-size="11" font-family="sans-serif">ADDDATE_ID加入日期ID</text>
+<text x="28" y="386" fill="currentColor" font-size="11" font-family="sans-serif">ADDDATE加入日期</text>
+<text x="28" y="403" fill="currentColor" font-size="11" font-family="sans-serif">STOREID店铺ID</text>
+<text x="28" y="420" fill="currentColor" font-size="11" font-family="sans-serif">TOTLEAMOUNT总金额</text>
+<text x="28" y="437" fill="currentColor" font-size="11" font-family="sans-serif">LASTDAY_ID最后一次消费日期ID</text>
+<text x="28" y="454" fill="currentColor" font-size="11" font-family="sans-serif">LASTDAY最后一次消费日期</text>
+<text x="28" y="471" fill="currentColor" font-size="11" font-family="sans-serif">EMPID员工ID</text>
+<rect x="16" y="485" width="288" height="22" fill="rgba(91,108,255,.14)"/>
+<rect x="16" y="485" width="288" height="56" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<text x="28" y="500" fill="currentColor" font-size="12" font-weight="bold" font-family="sans-serif">日期表 date</text>
+<text x="28" y="520" fill="currentColor" font-size="11" font-family="sans-serif">ID日期id</text>
+<text x="28" y="537" fill="currentColor" font-size="11" font-family="sans-serif">DATE日期</text>
+</svg>

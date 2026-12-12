@@ -1,0 +1,41 @@
+<svg viewBox="0 0 320 216" xmlns="http://www.w3.org/2000/svg" role="img"><text x="16" y="20" fill="currentColor" font-size="13" font-weight="bold" font-family="sans-serif">学生成绩与及格线、优秀线</text>
+<rect x="16" y="30" width="288" height="24" fill="rgba(91,108,255,.14)"/>
+<rect x="16" y="30" width="288" height="168" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<line x1="88" y1="30" x2="88" y2="198" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="160" y1="30" x2="160" y2="198" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="232" y1="30" x2="232" y2="198" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="16" y1="54" x2="304" y2="54" stroke="currentColor" stroke-width="1" opacity=".3"/>
+<line x1="16" y1="78" x2="304" y2="78" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="102" x2="304" y2="102" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="126" x2="304" y2="126" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="150" x2="304" y2="150" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<line x1="16" y1="174" x2="304" y2="174" stroke="currentColor" stroke-width="1" opacity=".25"/>
+<text x="52" y="46" text-anchor="middle" fill="currentColor" font-size="12" font-weight="bold" font-family="sans-serif">姓名</text>
+<text x="124" y="46" text-anchor="middle" fill="currentColor" font-size="12" font-weight="bold" font-family="sans-serif">成绩</text>
+<text x="196" y="46" text-anchor="middle" fill="currentColor" font-size="12" font-weight="bold" font-family="sans-serif">及格线</text>
+<text x="268" y="46" text-anchor="middle" fill="currentColor" font-size="12" font-weight="bold" font-family="sans-serif">优秀线</text>
+<text x="52" y="70" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">张一</text>
+<text x="124" y="70" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">55</text>
+<text x="196" y="70" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">60</text>
+<text x="268" y="70" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">85</text>
+<text x="52" y="94" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">王二</text>
+<text x="124" y="94" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">88</text>
+<text x="196" y="94" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">60</text>
+<text x="268" y="94" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">85</text>
+<text x="52" y="118" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">陈三</text>
+<text x="124" y="118" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">62</text>
+<text x="196" y="118" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">60</text>
+<text x="268" y="118" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">85</text>
+<text x="52" y="142" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">李四</text>
+<text x="124" y="142" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">78</text>
+<text x="196" y="142" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">60</text>
+<text x="268" y="142" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">85</text>
+<text x="52" y="166" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">五毛</text>
+<text x="124" y="166" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">99</text>
+<text x="196" y="166" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">60</text>
+<text x="268" y="166" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">85</text>
+<text x="52" y="190" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">胡六</text>
+<text x="124" y="190" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">45</text>
+<text x="196" y="190" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">60</text>
+<text x="268" y="190" text-anchor="middle" fill="currentColor" font-size="12" font-family="sans-serif">85</text>
+</svg>
